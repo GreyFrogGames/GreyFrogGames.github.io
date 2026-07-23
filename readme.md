@@ -1,8 +1,8 @@
 # GreyFrogGames
 
-Game design using Blender, Unity, Unreal, GDevelop, GIMP and other tools.
+Game design using Blender, GDevelop, Godot, Unity, Unreal, GIMP and other tools.
 
-Free 3D assets, browser games, tutorials, and GDevelop extensions.
+Free 3D and 2D assets, browser games, tutorials, and GDevelop extensions.
 
 [![itch.io](https://img.shields.io/badge/itch.io-3D%20Assets-fa5c5c)](https://greyfroggames.itch.io/)
 [![YouTube](https://img.shields.io/badge/YouTube-Tutorials-red)](https://youtube.com/@GreyFrogGames)
@@ -20,7 +20,7 @@ See inside your 3D models. Find the individual parts inside a `.glb` or `.gltf` 
 show or hide them — in your GDevelop game, or right in your browser.
 
 **→ [Overview](https://github.com/greyfroggames/MeshPartsVisibility-landing)**
-· [GDevelop extension](https://github.com/greyfroggames/MeshPartsVisibility)
+· [GDevelop extension](https://github.com/GreyFrogGames/gDevExt_MeshPartsVisibility)
 · Browser inspector _(coming soon)_
 
 ---
@@ -107,20 +107,8 @@ and getting models game-ready.
 
 ## 🌐 Website
 
-A new site built with three.js, showcasing the 3D models interactively rather than as static
-screenshots.
-
-**Status:** in planning.
-
-<!--
-### Running it locally
-1. Clone this repository.
-2. Add setup steps here.
-3. Open in your browser.
-
-### Publishing
-Push to the publishing branch — GitHub Pages rebuilds automatically.
--->
+Check out my interactive 3D [website](https://greyfroggames.github.io/) built using three.js, 
+showcasing the 3D models interactively rather than as static screenshots.
 
 ---
 
@@ -139,6 +127,7 @@ they describe. This page links out rather than duplicating them.
 
 ## 🔗 Elsewhere
 
+[Website](https://greyfroggames.github.io/) ·
 [itch.io](https://greyfroggames.itch.io/) ·
 [YouTube](https://youtube.com/@GreyFrogGames) ·
 [gd.games](https://gd.games/greyfroggames) ·
