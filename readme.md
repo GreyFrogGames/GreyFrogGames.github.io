@@ -125,20 +125,6 @@ they describe. This page links out rather than duplicating them.
 
 ---
 
-## 🔗 Social Links
-
-[Website](https://greyfroggames.github.io/) ·
-[itch.io](https://greyfroggames.itch.io/) ·
-[YouTube](https://youtube.com/@GreyFrogGames) ·
-[gd.games](https://gd.games/greyfroggames) ·
-[OpenGameArt](https://opengameart.org/users/greyfroggames) ·
-[Discord](https://discord.gg/NHmwjeG3qW) ·
-[Bluesky](https://bsky.app/profile/greyfroggames.bsky.social) ·
-[Mastodon](https://mastodon.world/@GreyFrogGames) ·
-[Blog (archive)](https://greyfroggames.blogspot.com/)
-
----
-
 ## Contact
 
 Questions or suggestions? Open an issue on the relevant project repository, or say hello on
