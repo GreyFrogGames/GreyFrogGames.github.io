@@ -125,7 +125,7 @@ they describe. This page links out rather than duplicating them.
 
 ---
 
-## 🔗 Elsewhere
+## 🔗 Social Links
 
 [Website](https://greyfroggames.github.io/) ·
 [itch.io](https://greyfroggames.itch.io/) ·
