@@ -1,1 +1,114 @@
-Hello world!
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreyFrogGames | 3D Assets & Development</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+</head>
+<body id="home">
+
+    <!-- Header fixed to the top left -->
+    <header class="brand-header">
+        <!-- Added anchor tag to make the logo clickable -->
+        <a href="#home" style="text-decoration: none;">
+            <h1 class="logo">
+                <!-- <span class="greyfrog">GreyFrog</span><span class="games">Games</span> -->
+                <img src="\Images\Logo.png" class="logoImg">
+            </h1>
+        </a>
+    </header>
+
+    <!-- FIXED BACKGROUND: Random Mascot -->
+        <div class="hero-image">
+            <img id="dynamic-mascot" src="" alt="GreyFrogGames Mascot">
+        </div>
+
+    <!-- Randomize Hero Image Script -->
+    <script>
+        // Array of your mascot images
+        const mascotImages = [
+            "images/Skeleton_home.png",
+            "Images/Alien_home.png"
+            // You can easily add more here later, e.g., "Images/Ghost_home.png"
+        ];
+
+        // Pick a random index based on the number of images in the array
+        const randomIndex = Math.floor(Math.random() * mascotImages.length);
+        
+        // Inject the random image path into the HTML tag
+        document.getElementById("dynamic-mascot").src = mascotImages[randomIndex];
+    </script>
+
+
+    <!-- SCROLLING CONTENT WRAPPER -->
+    <main class="content-scroll-wrapper">
+        
+        <!-- Screen 1: The Landing Navigation -->
+<section class="landing-screen">
+    <div class="hero-content">
+        <h2>Create. Learn. Inspire.</h2>
+        <p>Premium 3D models, 2D art, and environments built by indie developers for indie developers.</p>
+    <div class="hero-buttons">
+        <a href="#assets" class="btn-primary">Explore Assets</a>
+        <a href="https://www.youtube.com/@GreyFrogGames" class="btn-secondary" target="_blank">Tutorials</a>
+    </div>
+    </div>
+</section>
+
+        <!-- Screen 2: Game Assets Anchor -->
+        <section id="assets" class="anchor-section">
+            
+            <!-- Alternating Font Header -->
+            <h2 class="section-title logo">
+                <span class="greyfrog">Game</span><span class="games">Assets</span>
+            </h2>
+
+            <!-- Bundles (2 Across) -->
+            <div class="grid-bundles">
+                <a href="https://itch.io/c/4878900/assets-halloween-theme" class="itch-tile" target="_blank">
+                    <img src="images/Halloween_Bundle.png" alt="Halloween Bundle" class="tile-img">
+                    <h4>Graveyard Kit / Halloween Bundle</h4>
+                    <p>Complete ecosystem with skeleton, props, and sounds.</p>
+                </a>
+                <a href="https://itch.io/c/5392911/assets-3d-characters" class="itch-tile" target="_blank">
+                    <img src="images/Character_bundle.png" alt="3D Character Bundle" class="tile-img">
+                    <h4>3D Character Bundle</h4>
+                    <p>Fully Rigged and Animated 3D Characters.</p>
+                </a>
+            </div>
+
+            <!-- Individual Assets (4 Across) -->
+            <div class="grid-assets">
+                <a href="skeleton.html" class="itch-tile" >
+                    <img src="images/skeleton_tile.png" alt="Skeleton" class="tile-img">
+                    <h4>Skeleton</h4>
+                    <p>Fully rigged and animated 3D character.</p>
+                </a>
+                <a href="alien.html" class="itch-tile" target="_blank">
+                    <img src="images/alien_tile.png" alt="Alien" class="tile-img">
+                    <h4>Alien character</h4>
+                    <p>Fully rigged and animated 3D character.</p>
+                </a>
+                <a href="https://greyfroggames.itch.io/halloween-tombstones" class="itch-tile" target="_blank">
+                    <img src="images/reaper2.png" alt="Tombstones" class="tile-img">
+                    <h4>Tombstone Pack</h4>
+                    <p>5 distinct weathered grave markers.</p>
+                </a>
+                <a href="https://greyfroggames.itch.io/spacecraft-spaceship" class="itch-tile" target="_blank">
+                    <img src="images/spaceship.png" alt="Spaceship" class="tile-img">
+                    <h4>Spaceship</h4>
+                    <p>3D Spaceship.</p>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 GreyFrogGames. All assets available on <a href="https://greyfroggames.itch.io/" target="_blank">itch.io.</a></p>
+    </footer>
+
+</body>
+</html>
