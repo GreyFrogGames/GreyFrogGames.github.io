@@ -197,7 +197,7 @@ body {
 ------------------------------ */
 .grid-bundles {
     display: grid;
-    grid-template-columns: repeat(2, 1fr); /* 2 Across */
+    grid-template-columns: repeat(3, 1fr); /* 3 Across */
     gap: 2rem;
     margin-bottom: 3rem;
 }
@@ -252,6 +252,25 @@ body {
     font-size: 0.9rem;
     color: #A0A0A0;
     line-height: 1.4;
+}
+
+/* Links inside a tile, used on the Gingerbread Bundle page */
+.itch-tile .file-note {
+    color: #E0E0E0;
+    margin-top: 0.5rem;
+}
+
+.tile-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin-top: auto;
+    padding-top: 1rem;
+}
+
+.tile-links a {
+    color: #00ff08;
+    font-weight: 700;
 }
 
 .itch-tile:hover {
