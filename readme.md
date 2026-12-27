@@ -97,9 +97,10 @@ and getting models game-ready.
 
 **Recent videos**
 
-- [Fully Rendered Moon in under 5 minutes (Blender 4.2 EEVEE)](https://greyfroggames.blogspot.com/2024/08/fully-rendered-moon-in-under-5-minutes.html)
-- [Unstable Climb — GDevelop tutorial walkthrough](https://greyfroggames.blogspot.com/2024/06/unstable-climb-gdevelop-tutorial.html)
-- [Piskel Demo (with GDevelop and standalone)](https://greyfroggames.blogspot.com/2023/07/piskel-demo-with-gdevelop-and-standalone.html)
+- [Blender Python for Beginners: Code a Gingerbread Man, Rig It and Make It Walk](https://www.youtube.com/watch?v=4gWqQ-BwQDw)
+- [Gingerbread Cat Cookie from SVG in Blender](https://www.youtube.com/watch?v=GVPYk87foEs)
+- [Blender Geometry Nodes for Beginners: Gingerbread Star Cookie](https://www.youtube.com/watch?v=GBC5_vzM3JI)
+- [Make a Gingerbread House in Blender](https://www.youtube.com/watch?v=8R6S1WCkwJ0)
 
 **→ [Subscribe on YouTube](https://youtube.com/@GreyFrogGames)**
 
