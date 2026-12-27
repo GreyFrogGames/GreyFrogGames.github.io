@@ -208,6 +208,18 @@ body {
     gap: 1.5rem;
 }
 
+/* Row titles and button in the Tutorials section */
+.grid-title {
+    font-size: 1.5rem;
+    color: #FFFFFF;
+    margin-bottom: 1.5rem;
+}
+
+.grid-assets + .grid-title,
+.section-buttons {
+    margin-top: 3rem;
+}
+
 .itch-tile {
     background-color: rgba(37, 40, 36, 0.85);
     border: 1px solid rgba(255, 255, 255, 0.1);
@@ -309,6 +321,14 @@ footer {
 
 footer a {
     color: #00ff08;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
 }
 
 /* -----------------------------
